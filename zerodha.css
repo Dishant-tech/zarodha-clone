@@ -1,0 +1,12 @@
+body{
+ background-color: white;
+}
+    .Lowrider{
+        color: gray;
+        cursor: pointer;
+        padding-left: 30px;
+        font-family: Arial, sans-serif;
+    }
+ .text{
+    style:"font-family: Arial, sans-serif;"
+ }
